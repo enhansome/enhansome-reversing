@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "RPISEC",
             "repo": "Malware",
-            "stars": 4588,
+            "stars": 4589,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -67,7 +67,7 @@
             "open_issues": 17,
             "owner": "gdbinit",
             "repo": "MachOView",
-            "stars": 2875,
+            "stars": 2876,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -117,11 +117,11 @@
             "id": 40328394,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-28T00:32:32Z",
-            "open_issues": 827,
+            "last_commit": "2026-11-29T01:28:04Z",
+            "open_issues": 826,
             "owner": "angr",
             "repo": "angr",
-            "stars": 9426,
+            "stars": 9436,
             "topics": [
               "analysis",
               "angr",
@@ -220,7 +220,7 @@
             "open_issues": 23,
             "owner": "NtQuery",
             "repo": "Scylla",
-            "stars": 1465,
+            "stars": 1466,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -274,7 +274,7 @@
             "open_issues": 36,
             "owner": "jtsylve",
             "repo": "LiME",
-            "stars": 2064,
+            "stars": 2065,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -322,7 +322,7 @@
             "open_issues": 284,
             "owner": "unicorn-engine",
             "repo": "unicorn",
-            "stars": 9620,
+            "stars": 9625,
             "topics": [
               "arm",
               "arm64",
@@ -459,10 +459,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T13:56:45Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "erocarrera",
             "repo": "pefile",
-            "stars": 2091,
+            "stars": 2092,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -528,7 +528,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-10T15:02:41Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "Neo23x0",
             "repo": "yarGen",
             "stars": 1828,
@@ -569,7 +569,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:20:54.257Z",
+    "last_updated": "2026-11-29T02:15:31.960Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome reversing resources",
