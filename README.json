@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "RPISEC",
             "repo": "Malware",
-            "stars": 4589,
+            "stars": 4590,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -117,11 +117,11 @@
             "id": 40328394,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-29T22:04:55Z",
-            "open_issues": 827,
+            "last_commit": "2026-12-01T09:39:59Z",
+            "open_issues": 820,
             "owner": "angr",
             "repo": "angr",
-            "stars": 9441,
+            "stars": 9445,
             "topics": [
               "analysis",
               "angr",
@@ -220,7 +220,7 @@
             "open_issues": 23,
             "owner": "NtQuery",
             "repo": "Scylla",
-            "stars": 1466,
+            "stars": 1468,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:30.950Z"
@@ -247,7 +247,7 @@
             "open_issues": 221,
             "owner": "volatilityfoundation",
             "repo": "volatility",
-            "stars": 8059,
+            "stars": 8060,
             "topics": [
               "malware",
               "memory",
@@ -322,7 +322,7 @@
             "open_issues": 284,
             "owner": "unicorn-engine",
             "repo": "unicorn",
-            "stars": 9624,
+            "stars": 9629,
             "topics": [
               "arm",
               "arm64",
@@ -458,8 +458,8 @@
             "id": 33870982,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T20:53:20Z",
-            "open_issues": 54,
+            "last_commit": "2026-11-30T08:47:05Z",
+            "open_issues": 52,
             "owner": "erocarrera",
             "repo": "pefile",
             "stars": 2092,
@@ -569,7 +569,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:45:33.341Z",
+    "last_updated": "2026-12-01T09:58:31.362Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome reversing resources",
